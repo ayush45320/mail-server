@@ -1,0 +1,7 @@
+Contact: mailto:admin@admin.com
+Preferred-Languages: en
+Policy: https://mail.shopay.lol/privacy
+Canonical: https://mail.shopay.lol/.well-known/security.txt
+
+# ShopayMail — self-hosted mail platform (temp mail + custom domains).
+# Report abuse or security issues to the contact above.

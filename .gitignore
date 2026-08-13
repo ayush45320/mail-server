@@ -1,0 +1,43 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Build output
+.next
+out
+tsconfig.tsbuildinfo
+__pycache__/
+*.py[cod]
+
+# Runtime data — contains mailbox password hashes, API keys and session secrets.
+# Never commit this.
+data/
+!data/.gitkeep
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*.crt
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
